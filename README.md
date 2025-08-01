@@ -1,3 +1,5 @@
+Generated using `npx @react-native-community/cli init RN78Example --version 0.78.3`
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
